@@ -18,8 +18,8 @@ A monorepo containing three React SPAs that demonstrate how to implement and tes
 |                 | Package                   |
 | --------------- | ------------------------- |
 | Framework       | React 18                  |
-| Routing         | React Router v6           |
-| Build tool      | Vite 5                    |
+| Routing         | React Router v7           |
+| Build tool      | Vite 6                    |
 | Package manager | pnpm (workspace monorepo) |
 
 ---

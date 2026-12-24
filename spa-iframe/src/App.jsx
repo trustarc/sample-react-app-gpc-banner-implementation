@@ -1,5 +1,5 @@
 import React, { useEffect } from "react";
-import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Link } from "react-router";
 import { loadGPCScript, reinitGPC } from "./gpc.js";
 import PageOne from "./pages/PageOne.jsx";
 import PageTwo from "./pages/PageTwo.jsx";
